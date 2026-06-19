@@ -1,0 +1,6 @@
+# 界面展示信息：供宿主环境（如 Cowork）显示该 Skill 的名称、简介与默认提示。
+# 此文件不改变 Skill 的行为，核心指令始终以 SKILL.md 为准。
+interface:
+  display_name: "法言法语"
+  short_description: "将日常、口语或AI文本改写为准确、清晰、克制的法律中文"
+  default_prompt: "使用 $refine-legal-chinese 在不改变实体含义的前提下，将这段文字改写为准确、清晰的法律中文。"
